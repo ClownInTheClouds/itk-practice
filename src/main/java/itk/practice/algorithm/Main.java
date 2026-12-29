@@ -41,9 +41,8 @@ public class Main {
     }
 
     public static List<Integer> mergeSnake(List<Integer> first, List<Integer> second) {
-        if (first == null || second == null) {
-            return new ArrayList<>();
-        }
+        if (first == null) return second;
+        if (second == null) return first;
         int maxLength = Math.max(first.size(), second.size());
         var result = new ArrayList<Integer>(first.size() + second.size());
         for (int i = 0; i < maxLength; i++) {
@@ -58,9 +57,8 @@ public class Main {
     }
 
     public static List<Integer> mergeSnake2(List<Integer> first, List<Integer> second) {
-        if (first == null || second == null) {
-            return new ArrayList<>();
-        }
+        if (first == null) return second;
+        if (second == null) return first;
         int i = 0, j = 0;
         boolean firstCond, secondCond;
         var result = new ArrayList<Integer>(first.size() + second.size());
